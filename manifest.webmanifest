@@ -1,0 +1,15 @@
+{
+  "name": "Bookventory",
+  "short_name": "Bookventory",
+  "start_url": "./book-inventory-app.html",
+  "display": "standalone",
+  "background_color": "#f4fbfb",
+  "theme_color": "#2f7cf6",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
